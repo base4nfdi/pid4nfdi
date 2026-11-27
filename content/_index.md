@@ -54,9 +54,7 @@ sections:
         <p class="pid-description">Dive into the core of our collaborative network. The Community section is your hub for connecting with peers and leveraging shared knowledge.</p>
         <ul class="pid-service-list">
             <li><a href="https://pid.services.base4nfdi.de/community/focus-groups/" target="_blank" rel="noopener">Focus groups</a></li>
-            <li><a href="https://pid.services.base4nfdi.de/community/support/" target="_blank" rel="noopener">Open Hours</a></li>
             <li><a href="https://pid.services.base4nfdi.de/community/use-cases/" target="_blank" rel="noopener">Use Cases</a></li>
-            <li><a href="https://pid.services.base4nfdi.de/about/contact/" target="_blank" rel="noopener">1:1 Consultation</a></li>
         </ul>
           </div>
           
@@ -114,7 +112,7 @@ sections:
 
   - block: collection
     content:
-      title: Recent & Upcoming Events
+      title: Recent Events
       text:
       count: 3
       filters:
