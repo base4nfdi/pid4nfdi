@@ -10,7 +10,7 @@ sections:
       title: |
         <span style="font-size: 3rem;">Persistent Identifier Services for NFDI</span>
         <br />
-        <span style="color: #6c808099; font-size: 1.4rem;">in development</span>
+        <span style="color: #6c808099; font-size: 1.4rem;">Discontinued at the end of 2026</span>
       image:
         filename: PID4NFDI-top-neg.png
 
