@@ -11,8 +11,7 @@ sections:
       text: |-
         ## End of Project Funding by 2026
 
-Funding for the PID4NFDI Basic Service will end in December 2026. Therefore, the mailing address for contacting the project team ([pid4nfdi@lists.nfdi.de](mailto:pid4nfdi@lists.nfdi.de)) will be discontinued on December 31, 2026.
-
+Funding for the PID4NFDI Basic Service will end in December 2026. Therefore, the mailing address for contacting the project team ([pid4nfdi@lists.nfdi.de](mailto:pid4nfdi@lists.nfdi.de)) will be discontinued on December 31, 2026.  
 The Base4NFDI team is available to assist you with any general questions regarding basic services:
 * **Contact:** [base4nfdi-office@lists.nfdi.de](mailto:base4nfdi-office@lists.nfdi.de)
 * **Website:** [base4nfdi.de](https://base4nfdi.de/)
