@@ -1,4 +1,4 @@
---
+---
 title: Contact
 date: 2026-12-01
 
