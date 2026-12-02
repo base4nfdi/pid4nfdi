@@ -38,17 +38,13 @@ sections:
 
           ## ⚙️ Services and Tools 
           
-          As part of the PID4NFDI project, we are providing tools for the NFDI and the broader research community for creating, managing and exploring instrument PIDs:
+          During the integration phase of PID4NFDI, we developed tools for the NFDI and the broader research community to create, manage, and explore instrument PIDs:
       
           - [B2INST]({{<ref "#B2INST" >}}) and [DataCite]({{<ref "#DataCite" >}}): Assign PIDs to your research instruments.
 
           - [Federated Search]({{<ref "#federated" >}}): Explore instruments registered with either DataCite or B2INST, find connections to other research outputs or examine instrument metadata statistics. For a detailed explanation of the tool's features and/or the motivation for its provision, you can find our report on it as a deliverable within the PID4NFDI integration phase [here](https://zenodo.org/records/17734216).
 
           <br/>
-
-          ## 💬 Support
-
-          If you have questions about instrument registration or would like to set up a consultation meeting regarding instrument registration at your institution, please contact us at pid4nfdi@lists.nfdi.de or via our [contact form](https://pid.services.base4nfdi.de/about/contact/). 
 
   - block: markdown
     content:
