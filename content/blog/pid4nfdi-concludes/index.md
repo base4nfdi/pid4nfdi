@@ -1,7 +1,7 @@
 ---
 # Documentation: https://docs.hugoblox.com/ and https://gohugo.io/content-management/
 
-title: "PID4NFDI Concludes:"
+title: "PID4NFDI Concludes"
 subtitle: "A Look Back at Achievements and Where to Find Our Results"
 summary: "The NFDI basic service PID4NFDI will conclude as an operational service at the end of December 2026. The core outputs, tools, and resources developed over the past three years, however, will remain openly accessible and reusable."
 authors: ["antonia"]
@@ -77,3 +77,30 @@ Before PID4NFDI started, information on PIDs, providers, and implementation work
 * **Training Collection & PID4NFDI Cookbook:** To support capacity building, the team created the [PID4NFDI Cookbook](https://pid4nfdi.github.io/cookbook/) with practical implementation guides for 13 PID systems and providers, and a curated [Training Material Collection](https://pid.services.base4nfdi.de/training/) of 57 external and project-developed resources (including an interactive [LiaScript module on IGSN IDs](https://liascript.github.io/course/?https://raw.githubusercontent.com/PID4NFDI/IGSN-training/main/README.md)).
 * **Technical Services via GWDG:** NFDI consortia gained streamlined access to [ePIC Prefix Registration](https://www.pidconsortium.net/), the [Data Type Registry (DTR)](https://dtr-test.pidconsortium.eu/) for machine-actionable PID information types and JSON schema validation, the [PID Meta Resolver (PIDMR)](https://pidmr.gwdg.de/) resolving 49 PID types through a single entry point, and [B2INST](https://b2inst.gwdg.de/) for instrument PID registration.
 * **Metadata Tooling, IGSN Guidance & Incubator Projects:** PID4NFDI published practical [IGSN ID](https://www.igsn.org/) guidance for physical samples alongside the [DataCite Metadata Toolkit](https://github.com/PID4NFDI/datacite-metadata-toolkit), providing resolvable linked-data terms, validation profiles, and crosswalks to [Schema.org](https://schema.org/), [DCAT-AP](https://semiceu.github.io/DCAT-AP/), and [Wikidata](
+
+## What happens after the funding ends?
+
+PID4NFDI's funding will end in December 2026. At that time, it will no longer be a Basic Service for NFDI. Consulting services, outreach and support activities will be discontinued, as will the project’s social media channels and mailing list. However, the project's static resources, core tools, and publications will remain openly accessible and reusable:
+
+* **Website, Cookbook & Zenodo:** The [project website](https://pid.services.base4nfdi.de/) and the [PID4NFDI Cookbook](https://pid4nfdi.github.io/cookbook/) will remain available as reference resources until their contents are consolidated into the services of the [TIB PID Competence Center](https://www.tib.eu/en/services/pid-service) and [PID Network Germany](https://www.pid-network.de/). All citable reports, deliverables, guidelines, and presentation slides remain permanently archived in the [PID4NFDI Zenodo Community](https://zenodo.org/communities/pid4nfdi/).
+* **Tools:** The [PID Selection Tool](https://pid.services.base4nfdi.de/selection-tool/) will remain operational at its current stage without further maintenance or optimization. The [PIDINST Federated Search](https://pidinst.services.base4nfdi.de/) will continue to be hosted at TIB in coordination with [RDA’s PIDINST Working Group](https://www.rd-alliance.org/groups/persistent-identification-instruments-wg). Likewise, the [DataCite Metadata Toolkit](https://github.com/PID4NFDI/datacite-metadata-toolkit) and linked-data namespaces remain maintained at TIB.
+* **Ongoing Partner Services:** Technical services operated by GWDG—namely the [Data Type Registry (DTR)](https://dtr-test.pidconsortium.eu/), [PID Meta Resolver (PIDMR)](https://pidmr.gwdg.de/), [B2INST](https://b2inst.gwdg.de/), and [ePIC Handle prefixes](https://www.pidconsortium.net/)—will remain free for NFDI until the end of May 2027. Afterwards, they will return to their usual business model.
+
+## Why PID4NFDI will not enter the Ramp-Up Phase
+
+The Ramp-Up Phase proposal was designed to transform the project's modular service portfolio into a reliable, long-term NFDI basic service. This service would bridge the gap between NFDI consortia and the broader international PID ecosystem. It would do so by providing a unified help desk, a curated knowledge base, training offerings, guided workflows, aligned metadata standards, and defined service levels. These levels would be backed by dedicated service operators.
+
+According to the Base4NFDI evaluation framework, advancing to the Ramp-Up Phase required the explicit support of at least 75% of the NFDI consortia. Although a clear majority of consortia supported continuing PID4NFDI (with 69% approval), the proposal narrowly missed this high threshold. From our perspective, and based on our conversations with the consortia, this was due in part to abstentions being counted as negative votes, and in part to the often opaque internal decision-making and voting procedures within the consortia themselves. Following this experience, the Base4NFDI regulations were revised to clarify that resubmissions for basic services are not permitted under these circumstances.
+
+## How does support continue?
+
+Although PID4NFDI will no longer operate as a central NFDI contact point, support and exchange regarding PIDs will continue through established institutional help desks and national networks:
+
+* **Institutional Contacts:** The four partner institutions remain available for PID-related inquiries and advice—in particular the [TIB PID Competence Center](https://www.tib.eu/en/services/pid-service) ([pid@tib.eu](mailto:pid@tib.eu)), [GWDG](https://www.gwdg.de/) ([support@pidconsortium.net](mailto:support@pidconsortium.net)), [DataCite](https://datacite.org/) ([support@datacite.org](mailto:support@datacite.org)), and the [Helmholtz Open Science Office](https://os.helmholtz.de/) ([open-science@helmholtz.de](mailto:open-science@helmholtz.de)).
+* **PID Network Germany:** Coordination and community exchange across science and culture will continue through [PID Network Germany](https://www.pid-network.de/), which is preparing to enter its second DFG-funded project phase in 2027.
+
+## Thank you!
+
+The project partners would like to thank all NFDI consortia, working groups, infrastructure providers, and community members for their trust, feedback, and collaboration over the past three years.
+
+We look forward to staying connected and continuing our joint work on persistent identifiers across the research landscape!
