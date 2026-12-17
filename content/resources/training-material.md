@@ -88,7 +88,7 @@ sections:
 
         <div class="pid-card-grid">
 
-        <div class="pid-card pid-own pid-own-featured" data-type="Hands-on" data-provider="DataCite" data-domain="general audience" data-lang="en">
+        <div class="pid-card pid-own" data-type="Hands-on" data-provider="DataCite" data-domain="general audience" data-lang="en">
         <h3>🪨 <a href="https://liascript.github.io/course/?https://raw.githubusercontent.com/base4nfdi/pid4nfdi/main/static/training/igsn.md#1" target="_blank">Registering IGSN IDs: A Guide for Repository Managers</a></h3>
         <p class="pid-description">An interactive LiaScript training module on International Generic Sample Numbers (IGSN IDs), designed for repository managers working within or connected to the NFDI. Covers what an IGSN ID is, which objects can receive one, and how to get started with registration.</p>
         <div class="pid-types-badges">
@@ -116,6 +116,37 @@ sections:
         <div class="pid-actions">
           <button class="pid-toggle-details" onclick="toggleDetails(this)">Show details ↓</button>
           <a href="https://liascript.github.io/course/?https://raw.githubusercontent.com/base4nfdi/pid4nfdi/main/static/training/igsn.md#1" class="pid-btn-open" target="_blank" rel="noopener">Open resource ↗</a>
+        </div>
+        </div>
+
+        <div class="pid-card pid-own" data-type="Hands-on" data-provider="DataCite, ePIC Handle" data-domain="general audience" data-lang="en">
+        <h3>🔭 <a href="https://liascript.github.io/course/?https://raw.githubusercontent.com/base4nfdi/pid4nfdi/main/static/training/instrument.md#1" target="_blank">PIDs for Research Instruments: A Guide for Repository Managers</a></h3>
+        <p class="pid-description">An interactive LiaScript training module on persistent identifiers for research instruments, designed for repository managers working within or connected to the NFDI. Covers the two registration systems (B2INST and DataCite), good instrument metadata, linking instruments to datasets, and the three actions repositories need to take, with examples from HZB and the Sensor Management System.</p>
+        <div class="pid-types-badges">
+          <span class="pid-type-badge">PIDINST</span>
+          <span class="pid-type-badge">B2Inst</span>
+          <span class="pid-type-badge">ePIC Handle</span>
+          <span class="pid-type-badge">DataCite DOI</span>
+        </div>
+        <div class="pid-details" hidden>
+          <dl class="pid-metadata">
+          <dt>Authors:</dt>
+          <dd>Böhm, Jana; Edmunds, Rorie; Springer, Frederik; Kahlert, Torsten</dd>
+          <dt>Organisation:</dt>
+          <dd>PID4NFDI</dd>
+          <dt>Target Group:</dt>
+          <dd>Repository Managers</dd>
+          <dt>Duration:</dt>
+          <dd>25–30 minutes</dd>
+          <dt>License:</dt>
+          <dd>CC-BY-4.0</dd>
+          <dt>Learning Outcomes:</dt>
+          <dd>Explain what instrument PIDs are and which PID systems are available. Describe what good instrument metadata looks like and why it matters. Understand how instruments should be linked to datasets, publications, and other entities. Identify the three concrete actions repository managers must take to support instrument PIDs. Apply lessons from two contrasting real-world implementations (Helmholtz-Zentrum Berlin and the Sensor Management System).</dd>
+          </dl>
+        </div>
+        <div class="pid-actions">
+          <button class="pid-toggle-details" onclick="toggleDetails(this)">Show details ↓</button>
+          <a href="https://liascript.github.io/course/?https://raw.githubusercontent.com/base4nfdi/pid4nfdi/main/static/training/instrument.md#1" class="pid-btn-open" target="_blank" rel="noopener">Open resource ↗</a>
         </div>
         </div>
 
